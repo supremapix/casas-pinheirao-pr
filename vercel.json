@@ -60,6 +60,28 @@
       "dest": "/blog/kit-montagem-obra-completa-casa-pre-fabricada/index.html"
     },
     {
+      "src": "/blog/casa-pre-fabricada-de-madeira-vantagens-cuidados-durabilidade$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/casa-pre-fabricada-de-madeira-vantagens-cuidados-durabilidade/"
+      }
+    },
+    {
+      "src": "/blog/casa-pre-fabricada-de-madeira-vantagens-cuidados-durabilidade/$",
+      "dest": "/blog/casa-pre-fabricada-de-madeira-vantagens-cuidados-durabilidade/index.html"
+    },
+    {
+      "src": "/blog/como-preparar-o-terreno-para-casa-pre-fabricada$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/como-preparar-o-terreno-para-casa-pre-fabricada/"
+      }
+    },
+    {
+      "src": "/blog/como-preparar-o-terreno-para-casa-pre-fabricada/$",
+      "dest": "/blog/como-preparar-o-terreno-para-casa-pre-fabricada/index.html"
+    },
+    {
       "handle": "filesystem"
     },
     {

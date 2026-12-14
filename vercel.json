@@ -82,6 +82,40 @@
       "dest": "/blog/como-preparar-o-terreno-para-casa-pre-fabricada/index.html"
     },
     {
+      "src": "/blog/casa-pre-fabricada-de-alvenaria-ou-madeira-qual-escolher$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/casa-pre-fabricada-de-alvenaria-ou-madeira-qual-escolher/"
+      }
+    },
+    {
+      "src": "/blog/casa-pre-fabricada-de-alvenaria-ou-madeira-qual-escolher/$",
+      "dest": "/blog/casa-pre-fabricada-de-alvenaria-ou-madeira-qual-escolher/index.html"
+    },
+    {
+      "src": "/blog/casa-pre-fabricada-em-pinhais-e-curitiba-como-funciona$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/casa-pre-fabricada-em-pinhais-e-curitiba-como-funciona/"
+      }
+    },
+    {
+      "src": "/blog/casa-pre-fabricada-em-pinhais-e-curitiba-como-funciona/$",
+      "dest": "/blog/casa-pre-fabricada-em-pinhais-e-curitiba-como-funciona/index.html"
+    },
+    {
+      "src": "/favicon-96x96.png",
+      "dest": "/android-chrome-192x192.png"
+    },
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "dest": "/android-chrome-192x192.png"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "dest": "/android-chrome-512x512.png"
+    },
+    {
       "handle": "filesystem"
     },
     {

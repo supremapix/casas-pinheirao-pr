@@ -29,7 +29,7 @@ const footer = `<footer class="blog-footer"><div class="wrap">
     <div><a class="blog-footer-brand" href="/"><img src="${footerLogo}" alt="Casas Pinheirão" loading="lazy"></a><p>Casas de madeira e alvenaria sob medida em Pinhais, Curitiba e região.</p><div class="blog-social"><a href="https://instagram.com/casas_pinheirao">Instagram</a><a href="https://facebook.com/casasprefabricadapinheirao">Facebook</a></div></div>
     <div><h2>Navegação</h2><ul>${links(true)}</ul></div>
     <div><h2>Atendimento direto</h2><address class="blog-contact-card"><a href="${maps}">Av. Jacob Macanhan, 1369<br>Jardim Cláudia · Pinhais/PR</a><a href="${phone}">${phoneIcon} (41) 3667-8015</a><a href="${whatsapp}">${msgIcon} (41) 99630-1028</a><a href="mailto:casaspinheirao@casaspinheirao.com.br">casaspinheirao@casaspinheirao.com.br</a></address></div>
-    <div><h2>Horários da sede</h2><dl class="blog-schedule"><dt>Segunda a sexta</dt><dd>08:30 às 18:00</dd><dt>Sábado</dt><dd>09:00 às 13:00</dd></dl></div>
+    <div><h2>Horários da sede</h2><dl class="blog-schedule"><dt>Segunda a sexta</dt><dd>08:30 às 18:00</dd><dt>Sábado</dt><dd>fechado</dd></dl></div>
   </div>
   <div class="blog-legal"><p>© 2026 Casas Pinheirão · Todos os direitos reservados.</p><a href="/#/politica-de-privacidade">Política de Privacidade</a></div>
   <p class="blog-credit">Desenvolvido com <span aria-label="carinho">♥</span> por <a href="https://supremasite.com.br">Suprema Sites Express</a></p>

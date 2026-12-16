@@ -246,8 +246,8 @@ export const Footer: React.FC = () => {
                 <span className="text-white font-bold">08:30 às 18:00</span>
               </div>
               <div className="flex justify-between items-center pt-1">
-                <span className="text-gray-300 font-medium">Sábados:</span>
-                <span className="text-white font-bold">09:00 às 13:00</span>
+                <span className="text-gray-300 font-medium">Sábado:</span>
+                <span className="text-white font-bold">fechado</span>
               </div>
             </div>
 

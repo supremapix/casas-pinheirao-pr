@@ -211,8 +211,8 @@ export function Footer() {
                 <span className="text-white">08:30 - 18:00</span>
               </p>
               <p className="flex justify-between border-b border-white/5 pb-2">
-                <span>Sábados:</span>
-                <span className="text-white">09:00 - 13:00</span>
+                <span>Sábado:</span>
+                <span className="text-white">fechado</span>
               </p>
             </div>
             <div className="mt-8 p-6 bg-white/5 border border-white/10 rounded-sm">

@@ -117,7 +117,7 @@ export const Contact: React.FC = () => {
                     <div>
                       <h4 className="font-black text-sm uppercase tracking-widest text-pinheirao-black mb-1">Horário de Funcionamento</h4>
                       <p className="text-pinheirao-gray font-medium">Seg. a Sex. das 08:30 às 18:00</p>
-                      <p className="text-pinheirao-gray font-medium">Sábado das 09:00 às 13:00</p>
+                      <p className="text-pinheirao-gray font-medium">Sábado: fechado</p>
                     </div>
                   </div>
                 </div>

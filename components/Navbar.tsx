@@ -113,7 +113,7 @@ export const Navbar: React.FC = () => {
               <p className="font-bold flex items-center text-pinheirao-green pt-1">
                 <Clock size={16} className="mr-1.5 shrink-0" /> Horário de Atendimento:
               </p>
-              <p className="text-pinheirao-gray">Seg. a Sex. 08:30 às 18:00 | Sáb. 09:00 às 13:00</p>
+              <p className="text-pinheirao-gray">Seg. a Sex. 08:30 às 18:00 | Sáb. fechado</p>
             </div>
           </div>
         </div>

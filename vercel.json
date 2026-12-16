@@ -116,6 +116,28 @@
       "dest": "/android-chrome-512x512.png"
     },
     {
+      "src": "/blog/como-escolher-a-planta-da-casa-pre-fabricada$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/como-escolher-a-planta-da-casa-pre-fabricada/"
+      }
+    },
+    {
+      "src": "/blog/como-escolher-a-planta-da-casa-pre-fabricada/$",
+      "dest": "/blog/como-escolher-a-planta-da-casa-pre-fabricada/index.html"
+    },
+    {
+      "src": "/blog/documentacao-para-construir-casa-pre-fabricada$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/documentacao-para-construir-casa-pre-fabricada/"
+      }
+    },
+    {
+      "src": "/blog/documentacao-para-construir-casa-pre-fabricada/$",
+      "dest": "/blog/documentacao-para-construir-casa-pre-fabricada/index.html"
+    },
+    {
       "handle": "filesystem"
     },
     {

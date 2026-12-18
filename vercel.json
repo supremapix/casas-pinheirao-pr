@@ -138,6 +138,28 @@
       "dest": "/blog/documentacao-para-construir-casa-pre-fabricada/index.html"
     },
     {
+      "src": "/blog/fundacao-para-casa-pre-fabricada-tipos-e-cuidados$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/fundacao-para-casa-pre-fabricada-tipos-e-cuidados/"
+      }
+    },
+    {
+      "src": "/blog/fundacao-para-casa-pre-fabricada-tipos-e-cuidados/$",
+      "dest": "/blog/fundacao-para-casa-pre-fabricada-tipos-e-cuidados/index.html"
+    },
+    {
+      "src": "/blog/manutencao-de-casa-de-madeira-pre-fabricada$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/manutencao-de-casa-de-madeira-pre-fabricada/"
+      }
+    },
+    {
+      "src": "/blog/manutencao-de-casa-de-madeira-pre-fabricada/$",
+      "dest": "/blog/manutencao-de-casa-de-madeira-pre-fabricada/index.html"
+    },
+    {
       "handle": "filesystem"
     },
     {

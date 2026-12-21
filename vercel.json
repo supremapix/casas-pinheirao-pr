@@ -160,6 +160,28 @@
       "dest": "/blog/manutencao-de-casa-de-madeira-pre-fabricada/index.html"
     },
     {
+      "src": "/blog/telhado-para-casa-pre-fabricada-tipos-materiais-e-cuidados$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/telhado-para-casa-pre-fabricada-tipos-materiais-e-cuidados/"
+      }
+    },
+    {
+      "src": "/blog/telhado-para-casa-pre-fabricada-tipos-materiais-e-cuidados/$",
+      "dest": "/blog/telhado-para-casa-pre-fabricada-tipos-materiais-e-cuidados/index.html"
+    },
+    {
+      "src": "/blog/casa-pre-fabricada-em-terreno-pequeno-como-aproveitar-o-lote$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/casa-pre-fabricada-em-terreno-pequeno-como-aproveitar-o-lote/"
+      }
+    },
+    {
+      "src": "/blog/casa-pre-fabricada-em-terreno-pequeno-como-aproveitar-o-lote/$",
+      "dest": "/blog/casa-pre-fabricada-em-terreno-pequeno-como-aproveitar-o-lote/index.html"
+    },
+    {
       "handle": "filesystem"
     },
     {

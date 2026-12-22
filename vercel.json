@@ -5,6 +5,17 @@
   "installCommand": "yarn install",
   "routes": [
     {
+      "src": "/servicos-complementares-engeum$",
+      "status": 308,
+      "headers": {
+        "Location": "/servicos-complementares-engeum/"
+      }
+    },
+    {
+      "src": "/servicos-complementares-engeum/$",
+      "dest": "/servicos-complementares-engeum/index.html"
+    },
+    {
       "src": "/blog$",
       "status": 308,
       "headers": {

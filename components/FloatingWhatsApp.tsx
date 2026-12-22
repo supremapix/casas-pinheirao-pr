@@ -91,6 +91,7 @@ export const FloatingWhatsApp: React.FC = () => {
         </span>
       </a>
 
+      <a href="https://wa.me/5541996646761?text=Ol%C3%A1!%20Encontrei%20a%20Engeum%20pelo%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20um%20or%C3%A7amento." data-engeum-contact="true" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 2: Engeum Engenharia, contato independente" title="WhatsApp 2: Engeum Engenharia" className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-emerald-400 bg-[#0f2e24] text-white shadow-lg flex flex-col items-center justify-center shrink-0 hover:scale-105"><MessageCircle size={18}/><span className="text-[9px] font-bold leading-none">Engeum</span><span className="absolute -top-1 -right-1 bg-emerald-600 border-2 border-white rounded-full w-5 h-5 flex items-center justify-center text-[10px] font-bold">2</span></a>
       {/* 4. Botão WhatsApp Oficial com Alerta 100% Visível e Destacado */}
       <div className="relative inline-flex shrink-0">
         <a

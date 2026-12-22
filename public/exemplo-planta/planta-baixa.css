@@ -19,3 +19,5 @@
 .pin-plan__pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,2vw,1.5rem)}
 .pin-plan__pair figure{display:flex;flex-direction:column;align-items:center;padding:.7rem;border:1px solid #cbdad5;border-radius:.5rem;background:#fff}.pin-plan__pair figcaption{flex:1}.pin-plan__pair img{aspect-ratio:4/5}
 @media(max-width:620px){.pin-plan__pair{grid-template-columns:minmax(0,1fr)}}
+
+#pin-blog-contact-dock{position:fixed;right:12px;bottom:12px;z-index:60;display:flex;gap:8px;max-width:calc(100vw - 24px)}#pin-blog-contact-dock[hidden]{display:none}#pin-blog-contact-dock a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border-radius:999px;border:2px solid #fff;background:#125a45;color:#fff;text-decoration:none;font-weight:700;font-size:14px;box-shadow:0 3px 12px #0005}#pin-blog-contact-dock a[data-engeum-contact]{background:#0f2e24;border-color:#44cf91}#pin-blog-contact-dock a:focus-visible{outline:3px solid #0BB597;outline-offset:3px}

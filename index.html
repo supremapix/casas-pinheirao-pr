@@ -74,7 +74,7 @@
 
         document.addEventListener('click', function (e) {
           var a = e.target.closest && e.target.closest('a[href]');
-          if (!a) return;
+          if (!a || a.hasAttribute('data-engeum-contact')) return;
           var href = (a.getAttribute('href') || '').toLowerCase();
 
           if (/wa\.me|api\.whatsapp\.com|web\.whatsapp\.com|^whatsapp:/.test(href)) {

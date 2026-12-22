@@ -568,6 +568,7 @@ export const Home: React.FC = () => {
       {/* 11. Seção Oficial do Instagram */}
       <InstagramSection />
 
+      <section className="py-12 bg-[#eaf8f4]"><div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-4"><h2 className="text-2xl sm:text-3xl font-black">Serviços complementares da obra</h2><p className="text-base">Conheça a Engeum Engenharia, opção independente para consulta de fundações, projetos, coberturas e ampliações, com orçamento separado.</p><a href="/servicos-complementares-engeum/" className="inline-flex items-center min-h-[48px] px-5 py-3 rounded-md bg-pinheirao-black text-white font-bold">Conheça os serviços da Engeum</a></div></section>
       {/* 12. CTA Final de Conversão */}
       <section className="py-20 md:py-28 bg-[#0C0E12] text-white relative border-t border-white/10 overflow-hidden">
         {/* Background Image com Máxima Visibilidade */}
